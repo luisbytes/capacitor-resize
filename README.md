@@ -47,10 +47,7 @@ ionic cap run android
 
 Below are screenshots that illustrate the issue described above.
 
-<p align="center">
-	<img src="screenshots/one.png" alt="Screenshot 1" width="300" />
-</p>
+| Screenshot 1 | Screenshot 2 |
+|---|---|
+| <img src="screenshots/one.png" alt="Screenshot 1" width="300" /> | <img src="screenshots/two.png" alt="Screenshot 2" width="300" /> |
 
-<p align="center">
-	<img src="screenshots/two.png" alt="Screenshot 2" width="300" />
-</p>
