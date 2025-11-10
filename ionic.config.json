@@ -1,0 +1,7 @@
+{
+  "name": "capacitor-resize",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
